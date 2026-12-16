@@ -1,0 +1,130 @@
+{
+  "schema_version": 2,
+  "target": "BlockGluingMinEntropy",
+  "sources_sha256": "fd655738edfdd921bf916b537614d6edcdccb21d2a291295e9419769c4f4727d",
+  "external_hypotheses": [],
+  "open_problems": [],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 5,
+    "specification_definitions": 0,
+    "compared_theorems": 5,
+    "supporting": 0,
+    "note": "Five compared theorems from comparator.json, each with an axiom report in axioms.out (standard 3 axioms only). The six domain definitions (IsSubshiftLanguage, IsBlockGluing, wordCount, subshiftEntropy, minGluingLang, sftAvoid00And111) were audited as the Trusted Definition Surface rather than counted as separate claims. Sanity.lean covers all six with named affirmative and negative theorems."
+  },
+  "discipline": "pure-math",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "is_main": true,
+      "lean_theorem": "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing",
+      "informal_statement": "Conjecture 1 of arXiv:2012.09415v1 (\"The minimal positive entropy of binary c-block gluing subshifts is given by X_c = SFT(11, 101, ..., 10^{c-1}1)\") is false: it is not true that for every c >= 1 and every binary c-block-gluing subshift language L with positive topological entropy, h(X_c) <= h(L).",
+      "lean_statement_sha256": "442d42e81dde53c0bf35dfdedc89a63b8d8cfe46af11c37cf5f526a044aea61a",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C2",
+      "is_main": true,
+      "lean_theorem": "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing",
+      "informal_statement": "The binary subshift of finite type L = SFT(00, 111) avoiding 00 and 111 is a valid 3-block-gluing binary subshift language.",
+      "lean_statement_sha256": "aed611c9e959be3c885eeea554bb079513054cc790f09156a203c7ea8236e6d4",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C3",
+      "is_main": true,
+      "lean_theorem": "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3",
+      "informal_statement": "The 3-block-gluing binary subshift SFT(00, 111) has strictly positive topological entropy strictly smaller than the topological entropy of X_3 = SFT(11, 101, 1001).",
+      "lean_statement_sha256": "410a3d71874e00a3d64cd15806aa33ebb46e17cb553a30b7f4b55c33076512d4",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C4",
+      "is_main": false,
+      "lean_theorem": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "informal_statement": "The topological entropies of SFT(00, 111) and X_3 are explicitly separated by rational logarithms: log(5/4) <= h(SFT(00, 111)) < log(11/8) <= h(X_3).",
+      "lean_statement_sha256": "1694b1cb475da7fd6388b0517c6023c1e332892f269827f547335f773b4a63ea",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C5",
+      "is_main": false,
+      "lean_theorem": "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le",
+      "informal_statement": "The language of SFT(00, 111) contains at most 114 binary words of length 15.",
+      "lean_statement_sha256": "f4eede3e46bc07e09611bdfba87c8ab0d3ff6a62d71d8e535e6ca3121b113d17",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "BlockGluingMinEntropy.minGluingLang",
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 50,
+      "snippet": "i < j → w[i] = true → w[j] = true → c < j - i }",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "justification": "The subtraction j - i comes right after the hypothesis i < j, so the ℕ difference equals the true positive integer difference and can never truncate to 0. The spacing condition c < j - i is exactly 'any two 1s are more than c apart', which is the language of X_c = SFT(11, 101, ..., 10^{c-1}1). Sanity tests minGluingLang_one_not_mem_11 and minGluingLang_two_not_mem_101 pin the strict boundary."
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "kind": "division_operator",
+      "file": "Challenge.lean",
+      "line": 80,
+      "snippet": "Real.log (5 / 4) ≤ subshiftEntropy sftAvoid00And111 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "justification": "The kernel confirms the division is at type ℝ (the argument of Real.log), so 5/4 = 1.25 and 11/8 = 1.375 exactly, not truncated ℕ quotients. The denominators 4 and 8 are nonzero, so division junk cannot occur."
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "kind": "junk_value_api",
+      "file": "Challenge.lean",
+      "line": 80,
+      "snippet": "Real.log (5 / 4) ≤ subshiftEntropy sftAvoid00And111 ∧",
+      "details": [
+        "Real.log"
+      ],
+      "justification": "The explicit arguments 5/4 and 11/8 are positive reals, so Real.log returns the true natural logarithm. Inside subshiftEntropy, the log arguments are wordCount values of sftAvoid00And111 and minGluingLang 3, both at least 1 for every n (each language has words of every length), so the log 0 = 0 convention never triggers. A change of log base would scale both sides equally, so the comparisons do not depend on the base."
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+      "kind": "division_operator",
+      "file": "Challenge.lean",
+      "line": 43,
+      "snippet": "sInf { r : ℝ | ∃ n : ℕ, 1 ≤ n ∧ r = Real.log (wordCount L n : ℝ) / (n : ℝ) }",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "justification": "The denominator (n : ℝ) is bound with 1 ≤ n, so it is never zero and the x/0 = 0 junk value cannot arise. This is the paper's normalisation log|L(n)|/n, with n starting at 1."
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+      "kind": "junk_value_api",
+      "file": "Challenge.lean",
+      "line": 43,
+      "snippet": "sInf { r : ℝ | ∃ n : ℕ, 1 ≤ n ∧ r = Real.log (wordCount L n : ℝ) / (n : ℝ) }",
+      "details": [
+        "sInf",
+        "Real.log",
+        "InfSet.sInf"
+      ],
+      "justification": "For every L, the set is nonempty (it contains the n = 1 term) and bounded below by 0 (logs of naturals cast to ℝ are >= 0, with log 0 = log 1 = 0). So Real.sInf is the genuine greatest lower bound, never the empty or unbounded junk value 0. The log 0 path, which forces h = 0 (exercised deliberately in Sanity.subshiftEntropy_empty_eq_zero), needs some n >= 1 with no words of length n. That cannot happen under IsSubshiftLanguage or for minGluingLang c and sftAvoid00And111, so it cannot affect C1-C4. For factorial languages, inf_{n>=1} log|L(n)|/n equals the paper's limit by Fekete's lemma, matching main_journal.tex:132-133."
+    }
+  ]
+}

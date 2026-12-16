@@ -1,0 +1,753 @@
+{
+  "status": "PASS",
+  "verify_file": "BlockGluingMinEntropy/Verify.lean",
+  "print_axioms_statements": 5,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 50,
+      "kind": "nat_truncating_sub",
+      "declaration": "BlockGluingMinEntropy.minGluingLang",
+      "snippet": "i < j → w[i] = true → w[j] = true → c < j - i }",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 80,
+      "kind": "division_operator",
+      "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "snippet": "Real.log (5 / 4) ≤ subshiftEntropy sftAvoid00And111 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 80,
+      "kind": "junk_value_api",
+      "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "api": "Real.log",
+      "snippet": "Real.log (5 / 4) ≤ subshiftEntropy sftAvoid00And111 ∧",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 43,
+      "kind": "division_operator",
+      "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+      "snippet": "sInf { r : ℝ | ∃ n : ℕ, 1 ≤ n ∧ r = Real.log (wordCount L n : ℝ) / (n : ℝ) }",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 43,
+      "kind": "junk_value_api",
+      "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+      "api": "sInf",
+      "snippet": "sInf { r : ℝ | ∃ n : ℕ, 1 ≤ n ∧ r = Real.log (wordCount L n : ℝ) / (n : ℝ) }",
+      "details": [
+        "sInf",
+        "Real.log",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 5,
+    "exact_lean_claims": 5,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 5,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "BlockGluingMinEntropy",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "BlockGluingMinEntropy/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "fd655738edfdd921bf916b537614d6edcdccb21d2a291295e9419769c4f4727d",
+  "per_file_sha256": {
+    "BlockGluingMinEntropy.lean": "835d0d1936ae3c8f6f2999bbf2fd03af29c62134bdd03e61e746fae3bbd29bf2",
+    "BlockGluingMinEntropy/Basic.lean": "2900af6b01bc71decbc16426bfa1c918531f7e96aae6bc17718059fd88683afb",
+    "BlockGluingMinEntropy/Defs.lean": "dc45af1fda62643936108456f9e812310a9ef7b8a43ebd4fa5b9f8566cdda3db",
+    "BlockGluingMinEntropy/Sanity.lean": "7849cc3864c9a6c0bb88c2083fff46a53ba8412a03b916cebe4be99674ab4735",
+    "BlockGluingMinEntropy/Verify.lean": "f02b19d254c3833a2b95d308ea87c96624ed57cefad3e1c53dcc23013c9aada6"
+  },
+  "inputs_sha256": {
+    "BlockGluingMinEntropy/Verify.lean": "f02b19d254c3833a2b95d308ea87c96624ed57cefad3e1c53dcc23013c9aada6",
+    "BlockGluingMinEntropy.lean": "835d0d1936ae3c8f6f2999bbf2fd03af29c62134bdd03e61e746fae3bbd29bf2",
+    "BlockGluingMinEntropy/Basic.lean": "2900af6b01bc71decbc16426bfa1c918531f7e96aae6bc17718059fd88683afb",
+    "BlockGluingMinEntropy/Defs.lean": "dc45af1fda62643936108456f9e812310a9ef7b8a43ebd4fa5b9f8566cdda3db",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a6152d7ef91706c1a350d6e1730365487e563d682f7ea787b4a574c08ecfa13b"
+  },
+  "per_file_code_signatures": {
+    "BlockGluingMinEntropy.lean": {
+      "code_sha256": "b57c252673afcfe92f2470c2fd0f3b0042304c6ad58abc3444f98bae3f85610e",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BlockGluingMinEntropy/Basic.lean": {
+      "code_sha256": "0ccce72d4f26ffe7ea682026b0cc28177c64a391467543c655c20c659af57f8c",
+      "code_lines": 401,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          145,
+          false,
+          "mod_doc"
+        ],
+        [
+          358,
+          false,
+          "mod_doc"
+        ],
+        [
+          358,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          364,
+          false,
+          "decl_doc"
+        ],
+        [
+          386,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BlockGluingMinEntropy/Defs.lean": {
+      "code_sha256": "6948c16ca36dc71daf6da9454d16fa0a75fac5ceae37f20514aa2f215e9547f8",
+      "code_lines": 22,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BlockGluingMinEntropy/Sanity.lean": {
+      "code_sha256": "bbd84aff2eadf8cb5922a45ef20a71b015f27d5f1fd227b8d1d197b0063a9062",
+      "code_lines": 133,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "mod_doc"
+        ],
+        [
+          75,
+          false,
+          "mod_doc"
+        ],
+        [
+          83,
+          false,
+          "mod_doc"
+        ],
+        [
+          89,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          120,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BlockGluingMinEntropy/Verify.lean": {
+      "code_sha256": "b04bc0e2d793193927655c7ed2cecbf84e20987c1acfef5279bb877bf5dc7828",
+      "code_lines": 7,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a6152d7ef91706c1a350d6e1730365487e563d682f7ea787b4a574c08ecfa13b",
+    "lakefile.toml": "6f79a6472998c3c2752e252b87886548999ea36ee8e46e0d9c74482f872b385d"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "BlockGluingMinEntropy.Sanity.sftAvoid00And111_not_mem_00",
+      "BlockGluingMinEntropy.Sanity.minGluingLang_two_not_mem_101",
+      "BlockGluingMinEntropy.Sanity.minGluingLang_valid",
+      "BlockGluingMinEntropy.Sanity.wordCount_empty_one",
+      "BlockGluingMinEntropy.Sanity.not_isBlockGluing_singleton_nil",
+      "BlockGluingMinEntropy.Sanity.sftAvoid00And111_not_mem_111",
+      "BlockGluingMinEntropy.Sanity.wordCount_empty_one_ne_one",
+      "BlockGluingMinEntropy.Sanity.minGluingLang_one_not_mem_11",
+      "BlockGluingMinEntropy.Sanity.isBlockGluing_minGluingLang_one",
+      "BlockGluingMinEntropy.Sanity.subshiftEntropy_sft00_111_pos",
+      "BlockGluingMinEntropy.Sanity.isSubshiftLanguage_minGluingLang_one",
+      "BlockGluingMinEntropy.Sanity.subshiftEntropy_empty_eq_zero",
+      "BlockGluingMinEntropy.Sanity.not_subshiftEntropy_empty_pos",
+      "BlockGluingMinEntropy.Sanity.wordCount_univ_one",
+      "BlockGluingMinEntropy.Sanity.sftAvoid00And111_mem_1011",
+      "BlockGluingMinEntropy.Sanity.not_isSubshiftLanguage_empty",
+      "BlockGluingMinEntropy.Sanity.minGluingLang_one_mem_101"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 9,
+    "negative_tests": 8,
+    "errors": []
+  },
+  "declarations_verified": 5,
+  "axioms_stdout_sha256": "822a3e069b7e9f10bb5289c58bd89afdea1c44d33f086d5cc88fbd1ea035af67",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing": "Not   (∀ (c : Nat),     instLENat.le 1 c →       ∀ (L : Set (List Bool)),         BlockGluingMinEntropy.IsSubshiftLanguage L →           BlockGluingMinEntropy.IsBlockGluing c L →             Real.instLT.lt 0 (BlockGluingMinEntropy.subshiftEntropy L) →               Real.instLE.le (BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang c))                 (BlockGluingMinEntropy.subshiftEntropy L))",
+      "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing": "And (BlockGluingMinEntropy.IsSubshiftLanguage BlockGluingMinEntropy.sftAvoid00And111)   (BlockGluingMinEntropy.IsBlockGluing 3 BlockGluingMinEntropy.sftAvoid00And111)",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3": "And (Real.instLT.lt 0 (BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111))   (Real.instLT.lt (BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111)     (BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang 3)))",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation": "And (Real.instLE.le (Real.log (5 / 4)) (BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111))   (And     (Real.instLT.lt (BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111) (Real.log (11 / 8)))     (Real.instLE.le (Real.log (11 / 8))       (BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang 3))))",
+      "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le": "instLENat.le (BlockGluingMinEntropy.wordCount BlockGluingMinEntropy.sftAvoid00And111 15) 114"
+    },
+    "verify_axiom_queries_count": 5,
+    "trusted_definition_surface": [
+      "BlockGluingMinEntropy.IsBlockGluing (BlockGluingMinEntropy.Defs)",
+      "BlockGluingMinEntropy.IsSubshiftLanguage (BlockGluingMinEntropy.Defs)",
+      "BlockGluingMinEntropy.minGluingLang (BlockGluingMinEntropy.Defs)",
+      "BlockGluingMinEntropy.sftAvoid00And111 (BlockGluingMinEntropy.Defs)",
+      "BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.Defs)",
+      "BlockGluingMinEntropy.wordCount (BlockGluingMinEntropy.Defs)"
+    ],
+    "custom_definition_count": 6,
+    "spec_comparator_checked": 11,
+    "spec_comparator_theorems_checked": 5,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing": "¬∀ (c : ℕ), 1 ≤ c → ∀ (L : Set (List Bool)), BlockGluingMinEntropy.IsSubshiftLanguage L → BlockGluingMinEntropy.IsBlockGluing c L → 0 < BlockGluingMinEntropy.subshiftEntropy L → BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang c) ≤ BlockGluingMinEntropy.subshiftEntropy L",
+      "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing": "BlockGluingMinEntropy.IsSubshiftLanguage BlockGluingMinEntropy.sftAvoid00And111 ∧ BlockGluingMinEntropy.IsBlockGluing 3 BlockGluingMinEntropy.sftAvoid00And111",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3": "0 < BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 ∧ BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 < BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang 3)",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation": "Real.log (5 / 4) ≤ BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 ∧ BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 < Real.log (11 / 8) ∧ Real.log (11 / 8) ≤ BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang 3)",
+      "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le": "BlockGluingMinEntropy.wordCount BlockGluingMinEntropy.sftAvoid00And111 15 ≤ 114"
+    },
+    "statement_sha256": {
+      "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing": "442d42e81dde53c0bf35dfdedc89a63b8d8cfe46af11c37cf5f526a044aea61a",
+      "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing": "aed611c9e959be3c885eeea554bb079513054cc790f09156a203c7ea8236e6d4",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3": "410a3d71874e00a3d64cd15806aa33ebb46e17cb553a30b7f4b55c33076512d4",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation": "1694b1cb475da7fd6388b0517c6023c1e332892f269827f547335f773b4a63ea",
+      "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le": "f4eede3e46bc07e09611bdfba87c8ab0d3ff6a62d71d8e535e6ca3121b113d17"
+    },
+    "binders": {
+      "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing": 0,
+      "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing": 0,
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3": 0,
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation": 0,
+      "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le": 0
+    },
+    "witness_coverage": {
+      "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing": "inapplicable",
+      "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing": "inapplicable",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3": "inapplicable",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation": "inapplicable",
+      "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le": "inapplicable"
+    },
+    "nonvacuity": {
+      "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing": "True",
+      "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing": "True",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3": "True",
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation": "True",
+      "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le": "True"
+    },
+    "witnesses": {
+      "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing": [],
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3": [],
+      "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation": [],
+      "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing": [],
+      "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le": []
+    },
+    "surface": [
+      "BlockGluingMinEntropy.minGluingLang",
+      "BlockGluingMinEntropy.subshiftEntropy",
+      "BlockGluingMinEntropy.wordCount",
+      "BlockGluingMinEntropy.IsBlockGluing",
+      "BlockGluingMinEntropy.IsSubshiftLanguage",
+      "BlockGluingMinEntropy.sftAvoid00And111"
+    ],
+    "domain_model_surface": [
+      "BlockGluingMinEntropy.minGluingLang",
+      "BlockGluingMinEntropy.subshiftEntropy",
+      "BlockGluingMinEntropy.wordCount",
+      "BlockGluingMinEntropy.IsBlockGluing",
+      "BlockGluingMinEntropy.IsSubshiftLanguage",
+      "BlockGluingMinEntropy.sftAvoid00And111"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "BlockGluingMinEntropy.minGluingLang",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+        "details": [
+          "InfSet.sInf",
+          "Real.log"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.sftAvoid00And111"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.sftAvoid00And111_not_mem_00",
+        "statement": "[false, false] ∉ BlockGluingMinEntropy.sftAvoid00And111"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.minGluingLang"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.minGluingLang_two_not_mem_101",
+        "statement": "[true, false, true] ∉ BlockGluingMinEntropy.minGluingLang 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.IsSubshiftLanguage",
+          "BlockGluingMinEntropy.minGluingLang",
+          "BlockGluingMinEntropy.IsBlockGluing"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.minGluingLang_valid",
+        "statement": "∀ (c : ℕ), BlockGluingMinEntropy.IsSubshiftLanguage (BlockGluingMinEntropy.minGluingLang c) ∧ BlockGluingMinEntropy.IsBlockGluing c (BlockGluingMinEntropy.minGluingLang c)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.wordCount"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.wordCount_empty_one",
+        "statement": "BlockGluingMinEntropy.wordCount ∅ 1 = 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.IsBlockGluing"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.not_isBlockGluing_singleton_nil",
+        "statement": "¬BlockGluingMinEntropy.IsBlockGluing 1 {[]}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.sftAvoid00And111"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.sftAvoid00And111_not_mem_111",
+        "statement": "[true, true, true] ∉ BlockGluingMinEntropy.sftAvoid00And111"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.wordCount"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.wordCount_empty_one_ne_one",
+        "statement": "BlockGluingMinEntropy.wordCount ∅ 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.minGluingLang"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.minGluingLang_one_not_mem_11",
+        "statement": "[true, true] ∉ BlockGluingMinEntropy.minGluingLang 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.IsBlockGluing",
+          "BlockGluingMinEntropy.minGluingLang"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.isBlockGluing_minGluingLang_one",
+        "statement": "BlockGluingMinEntropy.IsBlockGluing 1 (BlockGluingMinEntropy.minGluingLang 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.subshiftEntropy",
+          "BlockGluingMinEntropy.sftAvoid00And111"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.subshiftEntropy_sft00_111_pos",
+        "statement": "0 < BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.IsSubshiftLanguage",
+          "BlockGluingMinEntropy.minGluingLang"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.isSubshiftLanguage_minGluingLang_one",
+        "statement": "BlockGluingMinEntropy.IsSubshiftLanguage (BlockGluingMinEntropy.minGluingLang 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.subshiftEntropy"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.subshiftEntropy_empty_eq_zero",
+        "statement": "BlockGluingMinEntropy.subshiftEntropy ∅ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.subshiftEntropy"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.not_subshiftEntropy_empty_pos",
+        "statement": "¬0 < BlockGluingMinEntropy.subshiftEntropy ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.wordCount"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.wordCount_univ_one",
+        "statement": "BlockGluingMinEntropy.wordCount Set.univ 1 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.sftAvoid00And111"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.sftAvoid00And111_mem_1011",
+        "statement": "[true, false, true, true] ∈ BlockGluingMinEntropy.sftAvoid00And111"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BlockGluingMinEntropy.IsSubshiftLanguage"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.not_isSubshiftLanguage_empty",
+        "statement": "¬BlockGluingMinEntropy.IsSubshiftLanguage ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BlockGluingMinEntropy.minGluingLang"
+        ],
+        "name": "BlockGluingMinEntropy.Sanity.minGluingLang_one_mem_101",
+        "statement": "[true, false, true] ∈ BlockGluingMinEntropy.minGluingLang 1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "BlockGluingMinEntropy.Sanity.isBlockGluing_minGluingLang_one",
+        "BlockGluingMinEntropy.Sanity.isSubshiftLanguage_minGluingLang_one",
+        "BlockGluingMinEntropy.Sanity.minGluingLang_one_mem_101",
+        "BlockGluingMinEntropy.Sanity.minGluingLang_valid",
+        "BlockGluingMinEntropy.Sanity.sftAvoid00And111_mem_1011",
+        "BlockGluingMinEntropy.Sanity.subshiftEntropy_empty_eq_zero",
+        "BlockGluingMinEntropy.Sanity.subshiftEntropy_sft00_111_pos",
+        "BlockGluingMinEntropy.Sanity.wordCount_empty_one",
+        "BlockGluingMinEntropy.Sanity.wordCount_univ_one"
+      ],
+      "negative": [
+        "BlockGluingMinEntropy.Sanity.minGluingLang_one_not_mem_11",
+        "BlockGluingMinEntropy.Sanity.minGluingLang_two_not_mem_101",
+        "BlockGluingMinEntropy.Sanity.not_isBlockGluing_singleton_nil",
+        "BlockGluingMinEntropy.Sanity.not_isSubshiftLanguage_empty",
+        "BlockGluingMinEntropy.Sanity.not_subshiftEntropy_empty_pos",
+        "BlockGluingMinEntropy.Sanity.sftAvoid00And111_not_mem_00",
+        "BlockGluingMinEntropy.Sanity.sftAvoid00And111_not_mem_111",
+        "BlockGluingMinEntropy.Sanity.wordCount_empty_one_ne_one"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "60fc603f17442e55b6a08b1f31e7b8ecd767dcb5fd95b6d20de67357910733d4",
+      "reader_sha256": "a6152d7ef91706c1a350d6e1730365487e563d682f7ea787b4a574c08ecfa13b",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

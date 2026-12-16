@@ -1,0 +1,114 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "BlockGluingMinEntropy.IsBlockGluing",
+      "type": "ℕ → Set (List Bool) → Prop",
+      "value": "fun (c : ℕ) (L : Set (List Bool)) =>\n  ∀ u ∈ L, ∀ v ∈ L, ∀ (n : ℕ), c ≤ n → ∃ (w : List Bool), w.length = n ∧ u ++ w ++ v ∈ L"
+    },
+    {
+      "kind": "def",
+      "name": "BlockGluingMinEntropy.IsSubshiftLanguage",
+      "type": "Set (List Bool) → Prop",
+      "value": "fun (L : Set (List Bool)) =>\n  [] ∈ L ∧\n    (∀ (u v w : List Bool), u ++ v ++ w ∈ L → v ∈ L) ∧ ∀ u ∈ L, (∃ (a : Bool), a :: u ∈ L) ∧ ∃ (b : Bool), u ++ [b] ∈ L"
+    },
+    {
+      "kind": "def",
+      "name": "BlockGluingMinEntropy.minGluingLang",
+      "type": "ℕ → Set (List Bool)",
+      "value": "fun (c : ℕ) =>\n  {w : List Bool | ∀ (i j : ℕ) (hi : i < w.length) (hj : j < w.length), i < j → w[i] = true → w[j] = true → c < j - i}"
+    },
+    {
+      "kind": "def",
+      "name": "BlockGluingMinEntropy.sftAvoid00And111",
+      "type": "Set (List Bool)",
+      "value": "{w : List Bool | ¬[false, false] <:+: w ∧ ¬[true, true, true] <:+: w}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "BlockGluingMinEntropy.subshiftEntropy",
+      "type": "Set (List Bool) → ℝ",
+      "value": "fun (L : Set (List Bool)) => sInf {r : ℝ | ∃ (n : ℕ), 1 ≤ n ∧ r = Real.log ↑(BlockGluingMinEntropy.wordCount L n) / ↑n}",
+      "value_typed": "fun (L : Set (List Bool)) =>\n  sInf {r : ℝ | ∃ (n : ℕ), 1 ≤ n ∧ r = Real.log (↑(BlockGluingMinEntropy.wordCount L n) : ℝ) / (↑n : ℝ)}"
+    },
+    {
+      "kind": "def",
+      "name": "BlockGluingMinEntropy.wordCount",
+      "type": "Set (List Bool) → ℕ → ℕ",
+      "value": "fun (L : Set (List Bool)) (n : ℕ) => {w : Fin n → Bool | List.ofFn w ∈ L}.card"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "BlockGluingMinEntropy.minGluingLang",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BlockGluingMinEntropy.subshiftEntropy",
+      "details": [
+        "InfSet.sInf",
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing",
+      "statement": "¬∀ (c : ℕ), 1 ≤ c → ∀ (L : Set (List Bool)), BlockGluingMinEntropy.IsSubshiftLanguage L → BlockGluingMinEntropy.IsBlockGluing c L → 0 < BlockGluingMinEntropy.subshiftEntropy L → BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang c) ≤ BlockGluingMinEntropy.subshiftEntropy L",
+      "statement_sha256": "442d42e81dde53c0bf35dfdedc89a63b8d8cfe46af11c37cf5f526a044aea61a"
+    },
+    {
+      "name": "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3",
+      "statement": "0 < BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 ∧ BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 < BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang 3)",
+      "statement_sha256": "410a3d71874e00a3d64cd15806aa33ebb46e17cb553a30b7f4b55c33076512d4"
+    },
+    {
+      "name": "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+      "statement": "Real.log (5 / 4) ≤ BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 ∧ BlockGluingMinEntropy.subshiftEntropy BlockGluingMinEntropy.sftAvoid00And111 < Real.log (11 / 8) ∧ Real.log (11 / 8) ≤ BlockGluingMinEntropy.subshiftEntropy (BlockGluingMinEntropy.minGluingLang 3)",
+      "statement_sha256": "1694b1cb475da7fd6388b0517c6023c1e332892f269827f547335f773b4a63ea"
+    },
+    {
+      "name": "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing",
+      "statement": "BlockGluingMinEntropy.IsSubshiftLanguage BlockGluingMinEntropy.sftAvoid00And111 ∧ BlockGluingMinEntropy.IsBlockGluing 3 BlockGluingMinEntropy.sftAvoid00And111",
+      "statement_sha256": "aed611c9e959be3c885eeea554bb079513054cc790f09156a203c7ea8236e6d4"
+    },
+    {
+      "name": "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le",
+      "statement": "BlockGluingMinEntropy.wordCount BlockGluingMinEntropy.sftAvoid00And111 15 ≤ 114",
+      "statement_sha256": "f4eede3e46bc07e09611bdfba87c8ab0d3ff6a62d71d8e535e6ca3121b113d17"
+    }
+  ]
+}

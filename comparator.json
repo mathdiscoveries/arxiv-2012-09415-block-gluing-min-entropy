@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BlockGluingMinEntropy.not_min_positive_entropy_block_gluing",
+    "BlockGluingMinEntropy.sftAvoid00And111_subshift_and_block_gluing",
+    "BlockGluingMinEntropy.sftAvoid00And111_entropy_pos_and_lt_X3",
+    "BlockGluingMinEntropy.sftAvoid00And111_entropy_separation",
+    "BlockGluingMinEntropy.sftAvoid00And111_wordCount_fifteen_le"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "BlockGluingMinEntropy: Pure-Kernel Lean 4 Disproof of arXiv:2012.09415v1 Conjecture 1 at c = 3"
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy"
+abstract: >-
+  Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization refuting
+  Conjecture 1 of Puzynina and Sablik (arXiv:2012.09415v1, 2020) in its formal
+  lower-bound reading: for every c >= 1, X_c = SFT(11, 101, ..., 10^{c-1}1) has
+  the least positive topological entropy among binary c-block-gluing subshifts.
+  The printed conjecture states attainment in prose and leaves the range of c
+  implicit. The counterexample is at c = 3: SFT(00, 111) is a valid
+  3-block-gluing binary subshift language with at most 114 words of length 15
+  and 0 < log(5/4) <= h(SFT(00, 111)) < log(11/8) <= h(X_3). Proves all 5
+  compared theorems in Solution.lean and the BlockGluingMinEntropy library with
+  zero sorry in
+  Solution.lean and the library, zero native_decide, and standard axioms
+  {propext, Classical.choice, Quot.sound} only. Generated and checked by AI
+  systems. No human mathematician has yet refereed the proof.

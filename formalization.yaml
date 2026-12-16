@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Disproof of Conjecture 1 of arXiv:2012.09415v1 (Minimal Positive Entropy of Binary c-Block-Gluing Subshifts)"
+  description: "The binary subshift forbidding 00 and 111 disproves Conjecture 1 of Puzynina and Sablik at c=3. Their proposed minimizer X_c requires at least c zeros between successive ones. In the counterexample Y, successive zeros instead enclose either one or two ones. We give a bridge of length three for each pair of boundary symbols and extend this construction to every longer gap. To compare entropies, we bound the number of words in each language from below at every length. For the upper bound on Y, a single length suffices. There are at most 114 admissible words of length 15, giving log(5/4)<= h(Y)<log(11/8)<= h(X_3). Thus the proposed minimum exceeds a positive entropy attained in the same class. The argument does not determine the minimum at c=3. Companion page and archive: https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.DS", "math.CO"]
+  msc2020: ["37B10", "37B40", "68R15"]
+
+sources:
+  - title: "Disproof of Conjecture 1 of arXiv:2012.09415v1 (Minimal Positive Entropy of Binary c-Block-Gluing Subshifts)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy"
+    relationship: other
+    author_endorsement: participated
+    note: "The manuscript gives a counterexample at distance three and proves a strict entropy comparison. The formalization includes the disproof and four supporting claims. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On entropies of block-gluing subshifts"
+    authors:
+      - "Svetlana Puzynina"
+      - "Mathieu Sablik"
+    id: "https://arxiv.org/abs/2012.09415v1"
+    type: paper
+    location: "https://arxiv.org/abs/2012.09415v1"
+    relationship: other
+    author_endorsement: n/a
+    note: "Section 2 supplies the definitions and the extension argument of Lemma 1. Section 6 treats the smaller distances. The counterexample refutes Conjecture 1 in Section 7."
+  - title: "Multidimensional sofic shifts without separation and their factors"
+    authors:
+      - "Mike Boyle"
+      - "Ronnie Pavlov"
+      - "Michael Schraudner"
+    id: "https://doi.org/10.1090/S0002-9947-10-05003-8"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9947-10-05003-8"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (companion preprint): Trans. Amer. Math. Soc. 362 (2010), 4617-4653, Zbl 1207.37011; introduces the block-gluing mixing property for multidimensional subshifts (zbMATH review and abstract only)."
+  - title: "Quantified block gluing for multidimensional subshifts of finite type: aperiodicity and entropy"
+    authors:
+      - "Silvère Gangloff"
+      - "Mathieu Sablik"
+    id: "https://arxiv.org/abs/1706.01627v3"
+    type: paper
+    location: "https://doi.org/10.1007/s11854-021-0172-5"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (litsearch C2): arXiv:1706.01627v3, J. Anal. Math. (2021), Zbl 1494.37009; arXiv:1706.01627v3 text consulted (abstract, introduction, Sections 5 and 6): introduces block gluing with a gap function for Z^2 subshifts of finite type, proves dense periodic points and computable entropy for gap functions satisfying f(n) = o(log n) and f <= id (Propositions 23 and 40), constructs an aperiodic linearly block gluing Z^2-SFT (Theorem 26), and shows that the entropies of linearly block gluing Z^2-SFTs are exactly the non-negative Pi_1-computable numbers (Theorem 41); it does not treat one-dimensional binary c-block-gluing subshifts or their minimal positive entropy."
+  - title: "Entropies realizable by block gluing Z^d shifts of finite type"
+    authors:
+      - "Ronnie Pavlov"
+      - "Michael Schraudner"
+    id: "https://doi.org/10.1007/s11854-015-0014-4"
+    type: paper
+    location: "https://doi.org/10.1007/s11854-015-0014-4"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (litsearch C3): J. Anal. Math. 126 (2015), 113-174; realizable entropies for Z^d block-gluing SFTs (abstract and metadata only; no open full text was found in the searches logged)."
+  - title: "Factoring onto Z^d subshifts with the finite extension property"
+    authors:
+      - "Raimundo Briceño"
+      - "Kevin McGoff"
+      - "Ronnie Pavlov"
+    id: "https://arxiv.org/abs/1611.03570v4"
+    type: paper
+    location: "https://arxiv.org/abs/1611.03570v4"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (companion preprint): arXiv:1611.03570v4 (2018); factor maps from block-gluing subshifts onto finite-extension-property SFTs (arXiv v4 introduction and main results read directly)."
+  - title: "Effect of quantified irreducibility on the computability of subshift entropy"
+    authors:
+      - "Silvère Gangloff"
+      - "Benjamin Hellouin de Menibus"
+    id: "https://doi.org/10.3934/dcds.2019083"
+    type: paper
+    location: "https://doi.org/10.3934/dcds.2019083"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (companion preprint): Discrete Contin. Dyn. Syst. 39 (2019), no. 4, 1975-2000, Zbl 1408.37028 (arXiv:1602.06166v3); Theorem 3.5 and Remark 8 prove uniform computability of entropy for one-dimensional c-block-gluing decidable subshifts (arXiv v3 Sections 1 and 3 read directly)."
+  - title: "Generalized belief propagation for the noiseless capacity and information rates of run-length limited constraints"
+    authors:
+      - "Giovanni Sabato"
+      - "Mehdi Molkaraie"
+    id: "https://arxiv.org/abs/1101.3214v2"
+    type: paper
+    location: "https://arxiv.org/abs/1101.3214v2"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (companion preprint): arXiv:1101.3214v2 (2011); states the definition and Shannon capacity of binary one-dimensional (d,k) run-length-limited constraints (arXiv v2 Section I read directly)."
+
+related_formalizations: []
+
+status:
+  scope: "Disproves arXiv:2012.09415v1 Conjecture 1 (minimal positive entropy of binary c-block-gluing subshifts achieved by X_c) in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) at c = 3 via SFT(00, 111). All 5 compared declarations in Challenge.lean / Solution.lean / comparator.json (not_min_positive_entropy_block_gluing, sftAvoid00And111_subshift_and_block_gluing, sftAvoid00And111_entropy_pos_and_lt_X3, sftAvoid00And111_entropy_separation, sftAvoid00And111_wordCount_fifteen_le) are proved unconditionally with zero sorry in Solution.lean and the library (outside Challenge.lean's 5 intentional Comparator placeholders), zero native_decide, and standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "ephemeral cloud build"
+    - method: agent
+      framework: "AI systems (statement-fidelity audit)"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local sandboxed seats"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+    note: "Section 2 supplies the definitions and the extension argument of Lemma 1. Section 6 treats the smaller distances. The counterexample refutes Conjecture 1 in Section 7."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via BlockGluingMinEntropy/Verify.lean (5 compared theorems; Solution.lean and the library use zero sorry, zero native_decide, and standard axioms only, while Challenge.lean holds the 5 intentional Palomar Comparator sorry placeholders). An automated statement-fidelity assessment documented in BlockGluingMinEntropy/fidelity.json mapped all 5 compared Lean theorem statements and specification definitions against their informal mathematical statements, domain/quantifier signoffs, and footgun checks (internal auditor session entries and raw verdicts are omitted from this archive). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "BlockGluingMinEntropy"
+  theorems:
+    - name: "not_min_positive_entropy_block_gluing"
+      informal: "Conjecture 1 of arXiv:2012.09415v1 is false: its lower bound h(X_c) <= h(L) does not hold for every c >= 1. At c = 3, X_3 fails to minimize positive entropy (witness: the theorems below)."
+    - name: "sftAvoid00And111_subshift_and_block_gluing"
+      informal: "SFT(00, 111) is a valid 3-block-gluing binary subshift language."
+    - name: "sftAvoid00And111_entropy_pos_and_lt_X3"
+      informal: "SFT(00, 111) has strictly positive topological entropy strictly below h(X_3)."
+    - name: "sftAvoid00And111_entropy_separation"
+      informal: "log(5/4) <= h(SFT(00, 111)) < log(11/8) <= h(X_3)."
+    - name: "sftAvoid00And111_wordCount_fifteen_le"
+      informal: "SFT(00, 111) contains at most 114 binary words of length 15."
