@@ -18,12 +18,12 @@ sources:
   - title: "Disproof of Conjecture 1 of arXiv:2012.09415v1 (Minimal Positive Entropy of Binary c-Block-Gluing Subshifts)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy"
+    id: "https://doi.org/10.5281/zenodo.25340861"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy"
+    location: "https://doi.org/10.5281/zenodo.25340861"
     relationship: other
     author_endorsement: participated
-    note: "The manuscript gives a counterexample at distance three and proves a strict entropy comparison. The formalization includes the disproof and four supporting claims. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The manuscript gives a counterexample at distance three and proves a strict entropy comparison. The formalization includes the disproof and four supporting claims. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy."
   - title: "On entropies of block-gluing subshifts"
     authors:
       - "Svetlana Puzynina"

@@ -20,6 +20,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25340861",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy",
       "relation": "isSupplementTo",
       "scheme": "url"
