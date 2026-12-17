@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: Apache-2.0
 url: "https://mathdiscoveries.org/results/arxiv-2012-09415-block-gluing-min-entropy"
+repository-code: "https://github.com/mathdiscoveries/arxiv-2012-09415-block-gluing-min-entropy"
 abstract: >-
   Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization refuting
   Conjecture 1 of Puzynina and Sablik (arXiv:2012.09415v1, 2020) in its formal

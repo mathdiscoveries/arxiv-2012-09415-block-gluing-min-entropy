@@ -49,6 +49,13 @@
       "reader_sha256": "4d101d7f65bf7f24c14f96603a5861829ebb60bee81144fc6c88a6d803777f2f",
       "reader_lines": 734,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "87407da449e4c33bf90f53e5533003d5ac2f598a4af6ce33ca0df2e3baa46df5",
+      "source_lines": 24,
+      "reader_sha256": "2287dc965f54e60894aff5fb63d0d03e64a383db23fb01aca6cb225bc7b8ecb1",
+      "reader_lines": 25
     }
   ]
 }
