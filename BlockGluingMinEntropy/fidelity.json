@@ -11,7 +11,7 @@
     "specification_definitions": 0,
     "compared_theorems": 5,
     "supporting": 0,
-    "note": "Five compared theorems from comparator.json, each with an axiom report in axioms.out (standard 3 axioms only). The six domain definitions (IsSubshiftLanguage, IsBlockGluing, wordCount, subshiftEntropy, minGluingLang, sftAvoid00And111) were audited as the Trusted Definition Surface rather than counted as separate claims. Sanity.lean covers all six with named affirmative and negative theorems."
+    "note": "Five compared theorems from comparator.json, each with an axiom report in axioms.out (standard 3 axioms only). The six domain definitions (IsSubshiftLanguage, IsBlockGluing, wordCount, subshiftEntropy, minGluingLang, sftAvoid00And111) were audited as the Trusted Definition Surface rather than counted as separate claims. Sanity.lean covers all six with named affirmative and negative theorems. Here scope.supporting is 0 because Verify.lean records no standalone #print axioms queries outside comparator.json; within comparator.json, the 5 compared claims comprise 3 main and 2 supporting."
   },
   "discipline": "pure-math",
   "claims": [
